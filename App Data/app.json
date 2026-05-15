@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "chefsapp",
+    "slug": "chefsapp",
+    "android":{
+      "package":"com.ntsako.chefsapp"
+    },
+    "version": "1.0.0",
+    
+   
+    "ios": {
+      "supportsTablet": true
+    },
+    
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  
+}
